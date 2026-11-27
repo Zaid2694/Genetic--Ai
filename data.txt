@@ -1,0 +1,31 @@
+python->explain machine learing simply
+
+
+
+
+
+
+
+
+
+gemini api >  model > answer
+
+gogole-genai
+
+
+1. dont send unnesscary huge prompts.
+2. dont long answer genrate.
+3. cheap model
+4. repeated api calls
+5. max_output
+
+1000 users x 20 api = 20,000
+
+400-request is wrong
+401-authentication error
+
+404-model not  found
+429-quota
+
+500/523
+provider

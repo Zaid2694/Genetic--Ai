@@ -1,0 +1,23 @@
+***refund_policty
+course_details
+placemnet***
+
+can i get  a refund after 5 days?
+
+example
+
+large Data-----
+Our Data Analyst course last for 6 months.->chunks
+Our Data Analyst course last for 6 months.->chunks
+Our Data Analyst course last for 6 months.->chunks
+Students get access to all recorded classes.->chunks
+Live classes from monday to fiday->chunks
+Refund request are accepted within 7 da\ys ofd income.->checks
+Students muat completed all asssigmnets.->checks
+Eliable students recives minimum 3 interview opportunityes.->chunks
+
+------
+
+
+How many interviews opportunites  do students get?
+Eliable students recives minimum 3 interview opportunityes.
